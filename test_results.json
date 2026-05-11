@@ -1,0 +1,11 @@
+{
+  "date": "2026-05-10",
+  "total_cases": 228,
+  "type_accuracy": 0.987,
+  "type_correct": 225,
+  "issue_precision": 0.935,
+  "issue_recall": 0.634,
+  "issue_f1": 0.755,
+  "avg_recall": 0.634,
+  "notes": "Context checks added for pcie5_gpu_false, boost_clock_marketing, e_cores_hidden, kf_no_igpu, false_claim. Full PC build price check uses GPU+CPU MSRP sum. Confidence floors: critical >= 0.65, suspicious >= 0.45, honest >= 0.30."
+}

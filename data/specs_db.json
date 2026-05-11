@@ -1,0 +1,184 @@
+{
+  "gpus": [
+    {"name": "RTX 5090", "brand": "NVIDIA", "vram_gb": 32, "bus_width": 512, "bandwidth_gbs": 1792, "cuda_cores": 21760, "tdp_watts": 575, "price_usd": 1999, "release_year": 2025, "memory_type": "GDDR7", "pcie_gen": 5, "tier": "enthusiast", "rt_cores": true, "dlss_version": 4, "ai_tops": 3358},
+    {"name": "RTX 5080", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 960, "cuda_cores": 10752, "tdp_watts": 360, "price_usd": 999, "release_year": 2025, "memory_type": "GDDR7", "pcie_gen": 5, "tier": "high_end", "rt_cores": true, "dlss_version": 4, "ai_tops": 1801},
+    {"name": "RTX 5070 Ti", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 896, "cuda_cores": 8960, "tdp_watts": 300, "price_usd": 749, "release_year": 2025, "memory_type": "GDDR7", "pcie_gen": 5, "tier": "high_end", "rt_cores": true, "dlss_version": 4, "ai_tops": 1460},
+    {"name": "RTX 5070", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 672, "cuda_cores": 6144, "tdp_watts": 250, "price_usd": 549, "release_year": 2025, "memory_type": "GDDR7", "pcie_gen": 5, "tier": "upper_mid", "rt_cores": true, "dlss_version": 4, "ai_tops": 988},
+    {"name": "RTX 5060 Ti", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 448, "cuda_cores": 4608, "tdp_watts": 180, "price_usd": 379, "release_year": 2025, "memory_type": "GDDR7", "pcie_gen": 5, "tier": "mid_range", "rt_cores": true, "dlss_version": 4, "ai_tops": 759},
+    {"name": "RTX 5060", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 384, "cuda_cores": 3840, "tdp_watts": 150, "price_usd": 299, "release_year": 2025, "memory_type": "GDDR7", "pcie_gen": 5, "tier": "mid_range", "rt_cores": true, "dlss_version": 4, "ai_tops": 614},
+    {"name": "RTX 4090", "brand": "NVIDIA", "vram_gb": 24, "bus_width": 384, "bandwidth_gbs": 1008, "cuda_cores": 16384, "tdp_watts": 450, "price_usd": 1599, "release_year": 2022, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "enthusiast", "rt_cores": true, "dlss_version": 3, "ai_tops": 1321},
+    {"name": "RTX 4080 Super", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 736, "cuda_cores": 10240, "tdp_watts": 320, "price_usd": 999, "release_year": 2024, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "dlss_version": 3, "ai_tops": 836},
+    {"name": "RTX 4080", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 716, "cuda_cores": 9728, "tdp_watts": 320, "price_usd": 1199, "release_year": 2022, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "dlss_version": 3, "ai_tops": 780},
+    {"name": "RTX 4070 Ti Super", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 672, "cuda_cores": 8448, "tdp_watts": 285, "price_usd": 799, "release_year": 2024, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "dlss_version": 3, "ai_tops": 700},
+    {"name": "RTX 4070 Ti", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 504, "cuda_cores": 7680, "tdp_watts": 285, "price_usd": 799, "release_year": 2023, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "dlss_version": 3, "ai_tops": 641},
+    {"name": "RTX 4070 Super", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 504, "cuda_cores": 7168, "tdp_watts": 220, "price_usd": 599, "release_year": 2024, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "dlss_version": 3, "ai_tops": 568},
+    {"name": "RTX 4070", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 504, "cuda_cores": 5888, "tdp_watts": 200, "price_usd": 549, "release_year": 2023, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "dlss_version": 3, "ai_tops": 466},
+    {"name": "RTX 4060 Ti 16GB", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 128, "bandwidth_gbs": 288, "cuda_cores": 4352, "tdp_watts": 165, "price_usd": 449, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "dlss_version": 3, "ai_tops": 353, "notes": "VRAM bottleneck due to 128-bit bus"},
+    {"name": "RTX 4060 Ti 8GB", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 288, "cuda_cores": 4352, "tdp_watts": 160, "price_usd": 399, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "dlss_version": 3, "ai_tops": 353},
+    {"name": "RTX 4060", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 272, "cuda_cores": 3072, "tdp_watts": 115, "price_usd": 299, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "dlss_version": 3, "ai_tops": 242},
+    {"name": "RTX 3090 Ti", "brand": "NVIDIA", "vram_gb": 24, "bus_width": 384, "bandwidth_gbs": 1008, "cuda_cores": 10752, "tdp_watts": 450, "price_usd": 1999, "release_year": 2022, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "enthusiast", "rt_cores": true, "dlss_version": 2, "ai_tops": 320},
+    {"name": "RTX 3090", "brand": "NVIDIA", "vram_gb": 24, "bus_width": 384, "bandwidth_gbs": 936, "cuda_cores": 10496, "tdp_watts": 350, "price_usd": 1499, "release_year": 2020, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "enthusiast", "rt_cores": true, "dlss_version": 2, "ai_tops": 285},
+    {"name": "RTX 3080 Ti", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 384, "bandwidth_gbs": 912, "cuda_cores": 10240, "tdp_watts": 350, "price_usd": 1199, "release_year": 2021, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "dlss_version": 2, "ai_tops": 320},
+    {"name": "RTX 3080", "brand": "NVIDIA", "vram_gb": 10, "bus_width": 320, "bandwidth_gbs": 760, "cuda_cores": 8704, "tdp_watts": 320, "price_usd": 699, "release_year": 2020, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "dlss_version": 2, "ai_tops": 238},
+    {"name": "RTX 3070 Ti", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 256, "bandwidth_gbs": 608, "cuda_cores": 6144, "tdp_watts": 290, "price_usd": 599, "release_year": 2021, "memory_type": "GDDR6X", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "dlss_version": 2, "ai_tops": 193},
+    {"name": "RTX 3070", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 256, "bandwidth_gbs": 448, "cuda_cores": 5888, "tdp_watts": 220, "price_usd": 499, "release_year": 2020, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "dlss_version": 2, "ai_tops": 172},
+    {"name": "RTX 3060 Ti", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 256, "bandwidth_gbs": 448, "cuda_cores": 4864, "tdp_watts": 200, "price_usd": 399, "release_year": 2020, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "dlss_version": 2, "ai_tops": 152},
+    {"name": "RTX 3060", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 360, "cuda_cores": 3584, "tdp_watts": 170, "price_usd": 329, "release_year": 2021, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "dlss_version": 2, "ai_tops": 112},
+    {"name": "RTX 3050", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 224, "cuda_cores": 2560, "tdp_watts": 130, "price_usd": 249, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "entry", "rt_cores": true, "dlss_version": 2, "ai_tops": 73},
+    {"name": "GTX 1650", "brand": "NVIDIA", "vram_gb": 4, "bus_width": 128, "bandwidth_gbs": 128, "cuda_cores": 896, "tdp_watts": 75, "price_usd": 149, "release_year": 2019, "memory_type": "GDDR5", "pcie_gen": 3, "tier": "entry"},
+    {"name": "GTX 1650 Super", "brand": "NVIDIA", "vram_gb": 4, "bus_width": 128, "bandwidth_gbs": 192, "cuda_cores": 1280, "tdp_watts": 100, "price_usd": 159, "release_year": 2019, "memory_type": "GDDR6", "pcie_gen": 3, "tier": "entry"},
+    {"name": "GTX 750 Ti", "brand": "NVIDIA", "vram_gb": 2, "bus_width": 128, "bandwidth_gbs": 86, "cuda_cores": 640, "tdp_watts": 60, "price_usd": 149, "release_year": 2014, "memory_type": "GDDR5", "pcie_gen": 3, "tier": "entry"},
+    {"name": "RX 9070 XT", "brand": "AMD", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 640, "stream_processors": 6144, "tdp_watts": 304, "price_usd": 599, "release_year": 2025, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "fsr_version": 3, "ai_tops": 1550},
+    {"name": "RX 9070", "brand": "AMD", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 576, "stream_processors": 4096, "tdp_watts": 220, "price_usd": 549, "release_year": 2025, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "fsr_version": 3, "ai_tops": 1034},
+    {"name": "RX 9060 XT", "brand": "AMD", "vram_gb": 16, "bus_width": 128, "bandwidth_gbs": 320, "stream_processors": 2048, "tdp_watts": 180, "price_usd": 349, "release_year": 2025, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "fsr_version": 3, "ai_tops": 470, "notes": "VRAM bottleneck due to 128-bit bus"},
+    {"name": "RX 9060", "brand": "AMD", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 288, "stream_processors": 1792, "tdp_watts": 150, "price_usd": 299, "release_year": 2025, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "fsr_version": 3, "ai_tops": 366},
+    {"name": "RX 7900 XTX", "brand": "AMD", "vram_gb": 24, "bus_width": 384, "bandwidth_gbs": 960, "stream_processors": 12288, "tdp_watts": 355, "price_usd": 999, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "enthusiast", "rt_cores": true, "fsr_version": 3, "ai_tops": 1229},
+    {"name": "RX 7900 XT", "brand": "AMD", "vram_gb": 20, "bus_width": 320, "bandwidth_gbs": 800, "stream_processors": 10752, "tdp_watts": 315, "price_usd": 899, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "fsr_version": 3, "ai_tops": 1067},
+    {"name": "RX 7800 XT", "brand": "AMD", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 624, "stream_processors": 3840, "tdp_watts": 263, "price_usd": 499, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "fsr_version": 3, "ai_tops": 744},
+    {"name": "RX 7700 XT", "brand": "AMD", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 432, "stream_processors": 3456, "tdp_watts": 245, "price_usd": 449, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "fsr_version": 3, "ai_tops": 592},
+    {"name": "RX 7600 XT", "brand": "AMD", "vram_gb": 16, "bus_width": 128, "bandwidth_gbs": 288, "stream_processors": 2048, "tdp_watts": 190, "price_usd": 329, "release_year": 2024, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "fsr_version": 3, "ai_tops": 396, "notes": "VRAM bottleneck due to 128-bit bus"},
+    {"name": "RX 7600", "brand": "AMD", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 288, "stream_processors": 2048, "tdp_watts": 165, "price_usd": 269, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "fsr_version": 3, "ai_tops": 371},
+    {"name": "RX 6900 XT", "brand": "AMD", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 512, "stream_processors": 5120, "tdp_watts": 300, "price_usd": 999, "release_year": 2020, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "fsr_version": 2},
+    {"name": "RX 6800 XT", "brand": "AMD", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 512, "stream_processors": 4608, "tdp_watts": 300, "price_usd": 649, "release_year": 2020, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "fsr_version": 2},
+    {"name": "RX 6700 XT", "brand": "AMD", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 384, "stream_processors": 2560, "tdp_watts": 230, "price_usd": 479, "release_year": 2021, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "fsr_version": 2},
+    {"name": "RX 6600", "brand": "AMD", "vram_gb": 8, "bus_width": 128, "bandwidth_gbs": 224, "stream_processors": 1792, "tdp_watts": 132, "price_usd": 329, "release_year": 2021, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "fsr_version": 2},
+    {"name": "Arc B580", "brand": "Intel", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 456, "stream_processors": 3072, "tdp_watts": 180, "price_usd": 249, "release_year": 2025, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "xeSS_version": 2},
+    {"name": "Arc B570", "brand": "Intel", "vram_gb": 10, "bus_width": 160, "bandwidth_gbs": 380, "stream_processors": 2560, "tdp_watts": 150, "price_usd": 219, "release_year": 2025, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "xeSS_version": 2},
+    {"name": "Arc A770 16GB", "brand": "Intel", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 512, "stream_processors": 4096, "tdp_watts": 225, "price_usd": 349, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "xeSS_version": 1},
+    {"name": "Arc A750", "brand": "Intel", "vram_gb": 8, "bus_width": 256, "bandwidth_gbs": 512, "stream_processors": 3584, "tdp_watts": 225, "price_usd": 289, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "mid_range", "rt_cores": true, "xeSS_version": 1},
+    {"name": "RTX A6000", "brand": "NVIDIA", "vram_gb": 48, "bus_width": 384, "bandwidth_gbs": 768, "cuda_cores": 10752, "tdp_watts": 300, "price_usd": 4650, "release_year": 2020, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "enthusiast", "notes": "Workstation GPU, not gaming"},
+    {"name": "RTX 4000", "brand": "NVIDIA", "vram_gb": 8, "bus_width": 256, "bandwidth_gbs": 416, "cuda_cores": 2304, "tdp_watts": 125, "price_usd": 900, "release_year": 2018, "memory_type": "GDDR6", "pcie_gen": 3, "tier": "upper_mid", "notes": "Quadro workstation GPU"},
+    {"name": "GTX 1630", "brand": "NVIDIA", "vram_gb": 4, "bus_width": 64, "bandwidth_gbs": 96, "cuda_cores": 512, "tdp_watts": 75, "price_usd": 139, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 3, "tier": "entry", "notes": "Extremely narrow 64-bit bus"},
+    {"name": "RX 580", "brand": "AMD", "vram_gb": 8, "bus_width": 256, "bandwidth_gbs": 256, "stream_processors": 2304, "tdp_watts": 185, "price_usd": 229, "release_year": 2017, "memory_type": "GDDR5", "pcie_gen": 3, "tier": "entry"},
+    {"name": "RX 6750 XT", "brand": "AMD", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 432, "stream_processors": 2560, "tdp_watts": 250, "price_usd": 419, "release_year": 2022, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "upper_mid", "rt_cores": true, "fsr_version": 2},
+    {"name": "RTX 4080 Laptop", "brand": "NVIDIA", "vram_gb": 12, "bus_width": 192, "bandwidth_gbs": 432, "cuda_cores": 7424, "tdp_watts": 150, "price_usd": 0, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "high_end", "rt_cores": true, "dlss_version": 3, "notes": "Mobile AD104; ~desktop RTX 4070 performance"},
+    {"name": "RTX 4090 Laptop", "brand": "NVIDIA", "vram_gb": 16, "bus_width": 256, "bandwidth_gbs": 576, "cuda_cores": 9728, "tdp_watts": 175, "price_usd": 0, "release_year": 2023, "memory_type": "GDDR6", "pcie_gen": 4, "tier": "enthusiast", "rt_cores": true, "dlss_version": 3, "notes": "Mobile AD103; ~desktop RTX 4070 Ti performance"}
+  ],
+  "cpus": [
+    {"name": "i9-14900K", "brand": "Intel", "cores": 24, "threads": 32, "base_ghz": 3.2, "boost_ghz": 6.0, "tdp_watts": 125, "pl2_watts": 253, "socket": "LGA1700", "tier": "enthusiast", "price_usd": 589, "release_year": 2023, "has_igpu": true, "notes": "Requires quality 360mm AIO"},
+    {"name": "i9-14900KS", "brand": "Intel", "cores": 24, "threads": 32, "base_ghz": 3.2, "boost_ghz": 6.2, "tdp_watts": 150, "pl2_watts": 320, "socket": "LGA1700", "tier": "enthusiast", "price_usd": 689, "release_year": 2024, "has_igpu": true, "notes": "Peak 6.2GHz on 1-2 cores only; needs 360mm AIO minimum"},
+    {"name": "i9-13900K", "brand": "Intel", "cores": 24, "threads": 32, "base_ghz": 3.0, "boost_ghz": 5.8, "tdp_watts": 125, "pl2_watts": 253, "socket": "LGA1700", "tier": "enthusiast", "price_usd": 589, "release_year": 2022, "has_igpu": true},
+    {"name": "i7-14700K", "brand": "Intel", "cores": 20, "threads": 28, "base_ghz": 3.4, "boost_ghz": 5.6, "tdp_watts": 125, "pl2_watts": 253, "socket": "LGA1700", "tier": "high_end", "price_usd": 409, "release_year": 2023, "has_igpu": true},
+    {"name": "i7-14700KF", "brand": "Intel", "cores": 20, "threads": 28, "base_ghz": 3.4, "boost_ghz": 5.6, "tdp_watts": 125, "pl2_watts": 253, "socket": "LGA1700", "tier": "high_end", "price_usd": 384, "release_year": 2023, "has_igpu": false, "notes": "No integrated GPU"},
+    {"name": "i7-13700K", "brand": "Intel", "cores": 16, "threads": 24, "base_ghz": 3.4, "boost_ghz": 5.4, "tdp_watts": 125, "pl2_watts": 253, "socket": "LGA1700", "tier": "high_end", "price_usd": 409, "release_year": 2022, "has_igpu": true},
+    {"name": "i5-14600K", "brand": "Intel", "cores": 14, "threads": 20, "base_ghz": 3.5, "boost_ghz": 5.3, "tdp_watts": 125, "pl2_watts": 181, "socket": "LGA1700", "tier": "upper_mid", "price_usd": 319, "release_year": 2023, "has_igpu": true},
+    {"name": "i5-13600K", "brand": "Intel", "cores": 14, "threads": 20, "base_ghz": 3.5, "boost_ghz": 5.1, "tdp_watts": 125, "pl2_watts": 181, "socket": "LGA1700", "tier": "upper_mid", "price_usd": 319, "release_year": 2022, "has_igpu": true},
+    {"name": "i5-13400F", "brand": "Intel", "cores": 10, "threads": 16, "base_ghz": 2.5, "boost_ghz": 4.6, "tdp_watts": 65, "pl2_watts": 154, "socket": "LGA1700", "tier": "mid_range", "price_usd": 207, "release_year": 2023, "has_igpu": false},
+    {"name": "i5-12600K", "brand": "Intel", "cores": 10, "threads": 16, "base_ghz": 3.7, "boost_ghz": 4.9, "tdp_watts": 125, "pl2_watts": 150, "socket": "LGA1700", "tier": "mid_range", "price_usd": 289, "release_year": 2021, "has_igpu": true},
+    {"name": "i5-12400", "brand": "Intel", "cores": 6, "threads": 12, "base_ghz": 2.5, "boost_ghz": 4.4, "tdp_watts": 65, "pl2_watts": 117, "socket": "LGA1700", "tier": "mid_range", "price_usd": 192, "release_year": 2022, "has_igpu": true},
+    {"name": "i5-12400F", "brand": "Intel", "cores": 6, "threads": 12, "base_ghz": 2.5, "boost_ghz": 4.4, "tdp_watts": 65, "pl2_watts": 117, "socket": "LGA1700", "tier": "mid_range", "price_usd": 177, "release_year": 2022, "has_igpu": false},
+    {"name": "i3-12100F", "brand": "Intel", "cores": 4, "threads": 8, "base_ghz": 3.3, "boost_ghz": 4.3, "tdp_watts": 58, "pl2_watts": 89, "socket": "LGA1700", "tier": "entry", "price_usd": 109, "release_year": 2022, "has_igpu": false},
+    {"name": "i9-9900K", "brand": "Intel", "cores": 8, "threads": 16, "base_ghz": 3.6, "boost_ghz": 5.0, "tdp_watts": 95, "pl2_watts": 210, "socket": "LGA1151", "tier": "high_end", "price_usd": 488, "release_year": 2018, "has_igpu": true, "notes": "Obsolete socket; 7+ years old"},
+    {"name": "i7-7700K", "brand": "Intel", "cores": 4, "threads": 8, "base_ghz": 4.2, "boost_ghz": 4.5, "tdp_watts": 91, "pl2_watts": 160, "socket": "LGA1151", "tier": "mid_range", "price_usd": 339, "release_year": 2017, "has_igpu": true, "notes": "4-core; severely outdated for modern gaming"},
+    {"name": "Ryzen 9 7950X", "brand": "AMD", "cores": 16, "threads": 32, "base_ghz": 4.5, "boost_ghz": 5.7, "tdp_watts": 170, "pl2_watts": 230, "socket": "AM5", "tier": "enthusiast", "price_usd": 549, "release_year": 2022, "has_igpu": true},
+    {"name": "Ryzen 9 7900X", "brand": "AMD", "cores": 12, "threads": 24, "base_ghz": 4.7, "boost_ghz": 5.6, "tdp_watts": 170, "pl2_watts": 230, "socket": "AM5", "tier": "high_end", "price_usd": 449, "release_year": 2022, "has_igpu": true},
+    {"name": "Ryzen 7 7800X3D", "brand": "AMD", "cores": 8, "threads": 16, "base_ghz": 4.2, "boost_ghz": 5.0, "tdp_watts": 120, "pl2_watts": 162, "socket": "AM5", "tier": "high_end", "price_usd": 449, "release_year": 2023, "has_igpu": true, "notes": "Best gaming CPU with 3D V-Cache; 96MB L3 total"},
+    {"name": "Ryzen 7 5800X3D", "brand": "AMD", "cores": 8, "threads": 16, "base_ghz": 3.4, "boost_ghz": 4.5, "tdp_watts": 105, "pl2_watts": 142, "socket": "AM4", "tier": "high_end", "price_usd": 329, "release_year": 2022, "has_igpu": true, "notes": "AM4 platform; 96MB L3 total"},
+    {"name": "Ryzen 7 7700X", "brand": "AMD", "cores": 8, "threads": 16, "base_ghz": 4.5, "boost_ghz": 5.4, "tdp_watts": 105, "pl2_watts": 142, "socket": "AM5", "tier": "upper_mid", "price_usd": 399, "release_year": 2022, "has_igpu": true},
+    {"name": "Ryzen 5 7600X", "brand": "AMD", "cores": 6, "threads": 12, "base_ghz": 4.7, "boost_ghz": 5.3, "tdp_watts": 105, "pl2_watts": 142, "socket": "AM5", "tier": "upper_mid", "price_usd": 299, "release_year": 2022, "has_igpu": true},
+    {"name": "Ryzen 5 7600", "brand": "AMD", "cores": 6, "threads": 12, "base_ghz": 3.8, "boost_ghz": 5.1, "tdp_watts": 65, "pl2_watts": 88, "socket": "AM5", "tier": "mid_range", "price_usd": 229, "release_year": 2023, "has_igpu": true},
+    {"name": "Ryzen 5 5600X", "brand": "AMD", "cores": 6, "threads": 12, "base_ghz": 3.7, "boost_ghz": 4.6, "tdp_watts": 65, "pl2_watts": 88, "socket": "AM4", "tier": "mid_range", "price_usd": 199, "release_year": 2020, "has_igpu": false},
+    {"name": "Ryzen 5 5600", "brand": "AMD", "cores": 6, "threads": 12, "base_ghz": 3.5, "boost_ghz": 4.4, "tdp_watts": 65, "pl2_watts": 88, "socket": "AM4", "tier": "mid_range", "price_usd": 139, "release_year": 2022, "has_igpu": false},
+    {"name": "Ryzen 5 3600", "brand": "AMD", "cores": 6, "threads": 12, "base_ghz": 3.6, "boost_ghz": 4.2, "tdp_watts": 65, "pl2_watts": 88, "socket": "AM4", "tier": "mid_range", "price_usd": 199, "release_year": 2019, "has_igpu": false},
+    {"name": "Ryzen 3 3100", "brand": "AMD", "cores": 4, "threads": 8, "base_ghz": 3.6, "boost_ghz": 3.9, "tdp_watts": 65, "pl2_watts": 88, "socket": "AM4", "tier": "entry", "price_usd": 99, "release_year": 2020, "has_igpu": false},
+    {"name": "Ryzen 9 8950X3D", "brand": "AMD", "cores": 16, "threads": 32, "base_ghz": 4.0, "boost_ghz": 5.7, "tdp_watts": 170, "socket": "AM5", "tier": "enthusiast", "price_usd": 699, "release_year": 2025, "has_igpu": true, "notes": "FAKE MODEL for detection testing"},
+    {"name": "Xeon E5-2670 v3", "brand": "Intel", "cores": 12, "threads": 24, "base_ghz": 2.4, "boost_ghz": 3.1, "tdp_watts": 120, "socket": "LGA2011-3", "tier": "mid_range", "price_usd": 50, "release_year": 2014, "has_igpu": false, "notes": "Server CPU; low IPC; not for gaming"},
+    {"name": "Xeon E5-2680 v4", "brand": "Intel", "cores": 14, "threads": 28, "base_ghz": 2.4, "boost_ghz": 3.3, "tdp_watts": 120, "socket": "LGA2011-3", "tier": "mid_range", "price_usd": 60, "release_year": 2016, "has_igpu": false, "notes": "Broadwell-EP; low IPC; DDR4-2400 ECC only"},
+    {"name": "Xeon E5-2660", "brand": "Intel", "cores": 8, "threads": 16, "base_ghz": 2.2, "boost_ghz": 3.0, "tdp_watts": 95, "socket": "LGA2011", "tier": "mid_range", "price_usd": 30, "release_year": 2012, "has_igpu": false, "notes": "Sandy Bridge-EP; extremely outdated"},
+    {"name": "Xeon E5-2420", "brand": "Intel", "cores": 6, "threads": 12, "base_ghz": 1.9, "boost_ghz": 2.4, "tdp_watts": 95, "socket": "LGA1356", "tier": "entry", "price_usd": 15, "release_year": 2012, "has_igpu": false, "notes": "Sandy Bridge-EN; terrible for gaming"},
+    {"name": "Xeon W-2295", "brand": "Intel", "cores": 18, "threads": 36, "base_ghz": 3.0, "boost_ghz": 4.6, "tdp_watts": 165, "socket": "LGA2066", "tier": "high_end", "price_usd": 1333, "release_year": 2019, "has_igpu": false, "notes": "Workstation CPU; great for rendering, mediocre for gaming"},
+    {"name": "Celeron G5905", "brand": "Intel", "cores": 2, "threads": 2, "base_ghz": 3.5, "boost_ghz": 3.5, "tdp_watts": 58, "socket": "LGA1200", "tier": "entry", "price_usd": 42, "release_year": 2021, "has_igpu": true, "notes": "2-core no HT; massive bottleneck for any modern GPU"},
+    {"name": "Core Ultra 9 285K", "brand": "Intel", "cores": 24, "threads": 24, "base_ghz": 3.7, "boost_ghz": 5.7, "tdp_watts": 125, "pl2_watts": 250, "socket": "LGA1851", "tier": "enthusiast", "price_usd": 589, "release_year": 2024, "has_igpu": true, "notes": "Arrow Lake; NPU 13 TOPS (not 77)"},
+    {"name": "Core Ultra 7 155H", "brand": "Intel", "cores": 16, "threads": 22, "base_ghz": 1.4, "boost_ghz": 4.8, "tdp_watts": 28, "pl2_watts": 65, "socket": "BGA", "tier": "mid_range", "price_usd": 0, "release_year": 2023, "has_igpu": true, "notes": "Mobile CPU; integrated Arc Graphics only"},
+    {"name": "Core Ultra 7 258V", "brand": "Intel", "cores": 8, "threads": 8, "base_ghz": 2.2, "boost_ghz": 4.8, "tdp_watts": 17, "pl2_watts": 37, "socket": "BGA", "tier": "mid_range", "price_usd": 0, "release_year": 2024, "has_igpu": true, "notes": "Lunar Lake; NPU 47 TOPS; very efficient"},
+    {"name": "i5-14400F", "brand": "Intel", "cores": 10, "threads": 16, "base_ghz": 2.5, "boost_ghz": 4.7, "tdp_watts": 65, "pl2_watts": 154, "socket": "LGA1700", "tier": "mid_range", "price_usd": 209, "release_year": 2024, "has_igpu": false},
+    {"name": "i7-12700F", "brand": "Intel", "cores": 12, "threads": 20, "base_ghz": 2.1, "boost_ghz": 4.9, "tdp_watts": 65, "pl2_watts": 180, "socket": "LGA1700", "tier": "high_end", "price_usd": 314, "release_year": 2021, "has_igpu": false},
+    {"name": "i9-13980HX", "brand": "Intel", "cores": 24, "threads": 32, "base_ghz": 2.2, "boost_ghz": 5.6, "tdp_watts": 55, "pl2_watts": 157, "socket": "BGA", "tier": "enthusiast", "price_usd": 0, "release_year": 2023, "has_igpu": true, "notes": "Mobile HX; 55W base throttles in most laptops"},
+    {"name": "Ryzen 7 9800X3D", "brand": "AMD", "cores": 8, "threads": 16, "base_ghz": 4.7, "boost_ghz": 5.2, "tdp_watts": 120, "pl2_watts": 162, "socket": "AM5", "tier": "enthusiast", "price_usd": 479, "release_year": 2024, "has_igpu": false, "notes": "Zen 5 X3D; best gaming CPU"},
+    {"name": "Xeon E5-2670 v3", "brand": "Intel", "cores": 12, "threads": 24, "base_ghz": 1.3, "boost_ghz": 3.1, "tdp_watts": 120, "pl2_watts": 120, "socket": "LGA2011-3", "tier": "entry", "price_usd": 50, "release_year": 2014, "has_igpu": false, "notes": "Haswell-EP server; low IPC; not for gaming"},
+    {"name": "Xeon E5-2697 v3", "brand": "Intel", "cores": 14, "threads": 28, "base_ghz": 1.3, "boost_ghz": 3.6, "tdp_watts": 145, "pl2_watts": 145, "socket": "LGA2011-3", "tier": "entry", "price_usd": 80, "release_year": 2014, "has_igpu": false, "notes": "Haswell-EP server; low clock; avoid for gaming"}
+  ],
+  "ssds": [
+    {"name": "Samsung 990 Pro", "brand": "Samsung", "capacity_gb": 1000, "interface": "NVMe PCIe 4.0", "seq_read_mbs": 7450, "seq_write_mbs": 6900, "random_read_iops": 1400000, "random_write_iops": 1550000, "nand_type": "TLC", "has_dram": true, "endurance_tbw": 600, "price_usd": 89, "release_year": 2022},
+    {"name": "Samsung 970 EVO Plus", "brand": "Samsung", "capacity_gb": 1000, "interface": "NVMe PCIe 3.0", "seq_read_mbs": 3500, "seq_write_mbs": 3300, "random_read_iops": 600000, "random_write_iops": 550000, "nand_type": "TLC", "has_dram": true, "endurance_tbw": 600, "price_usd": 79, "release_year": 2019},
+    {"name": "Crucial MX500", "brand": "Crucial", "capacity_gb": 1000, "interface": "SATA III", "seq_read_mbs": 560, "seq_write_mbs": 510, "random_read_iops": 95000, "random_write_iops": 90000, "nand_type": "TLC", "has_dram": true, "endurance_tbw": 360, "price_usd": 49, "release_year": 2017},
+    {"name": "WD Blue SN570", "brand": "Western Digital", "capacity_gb": 1000, "interface": "NVMe PCIe 3.0", "seq_read_mbs": 3500, "seq_write_mbs": 3000, "random_read_iops": 460000, "random_write_iops": 450000, "nand_type": "TLC", "has_dram": false, "endurance_tbw": 600, "price_usd": 59, "release_year": 2021},
+    {"name": "Samsung 870 QVO", "brand": "Samsung", "capacity_gb": 1000, "interface": "SATA III", "seq_read_mbs": 560, "seq_write_mbs": 530, "random_read_iops": 98000, "random_write_iops": 88000, "nand_type": "QLC", "has_dram": true, "endurance_tbw": 360, "price_usd": 55, "release_year": 2020, "notes": "QLC sustained write drops to 80-160MB/s"},
+    {"name": "Sabrent Rocket Q", "brand": "Sabrent", "capacity_gb": 4000, "interface": "NVMe PCIe 3.0", "seq_read_mbs": 3400, "seq_write_mbs": 3000, "random_read_iops": 550000, "random_write_iops": 680000, "nand_type": "QLC", "has_dram": true, "endurance_tbw": 940, "price_usd": 299, "release_year": 2020, "notes": "QLC sustained write 100-300MB/s after cache"}
+  ],
+  "monitors": [
+    {"name": "LG 27GP850", "brand": "LG", "size_inch": 27, "resolution": "2560x1440", "refresh_hz": 165, "panel_type": "IPS", "response_time_gtg_ms": 1, "response_time_mprt_ms": 1, "hdr": "HDR400", "brightness_nits": 400, "ports": ["HDMI 2.0", "DP 1.4"], "price_usd": 399, "release_year": 2021},
+    {"name": "Samsung Odyssey G7", "brand": "Samsung", "size_inch": 32, "resolution": "2560x1440", "refresh_hz": 240, "panel_type": "VA", "response_time_gtg_ms": 1, "response_time_mprt_ms": 1, "hdr": "HDR600", "brightness_nits": 600, "ports": ["HDMI 2.0", "DP 1.4"], "price_usd": 699, "release_year": 2020},
+    {"name": "Dell U2723QE", "brand": "Dell", "size_inch": 27, "resolution": "3840x2160", "refresh_hz": 60, "panel_type": "IPS", "response_time_gtg_ms": 5, "response_time_mprt_ms": 8, "hdr": "HDR400", "brightness_nits": 400, "ports": ["HDMI 2.0", "DP 1.4", "USB-C"], "price_usd": 549, "release_year": 2022}
+  ],
+  "psus": [
+    {"name": "Corsair RM850x", "brand": "Corsair", "watts": 850, "efficiency": "80 Plus Gold", "modular": "Full", "rails": "Single +12V", "12v_amperage": 70.8, "price_usd": 134, "release_year": 2021, "notes": "High quality; continuous power"},
+    {"name": "Seasonic Focus GX-750", "brand": "Seasonic", "watts": 750, "efficiency": "80 Plus Gold", "modular": "Full", "rails": "Single +12V", "12v_amperage": 62, "price_usd": 119, "release_year": 2019, "notes": "High quality; continuous power"},
+    {"name": "Thermaltake Toughpower GF1", "brand": "Thermaltake", "watts": 650, "efficiency": "80 Plus Gold", "modular": "Full", "rails": "Single +12V", "12v_amperage": 54, "price_usd": 89, "release_year": 2020, "notes": "Budget Gold"},
+    {"name": "Cooler Master MWE Bronze", "brand": "Cooler Master", "watts": 600, "efficiency": "80 Plus Bronze", "modular": "Non", "rails": "Single +12V", "12v_amperage": 49, "price_usd": 49, "release_year": 2018, "notes": "Entry level"},
+    {"name": "EVGA SuperNOVA 1000T2", "brand": "EVGA", "watts": 1000, "efficiency": "80 Plus Titanium", "modular": "Full", "rails": "Single +12V", "12v_amperage": 83.3, "price_usd": 299, "release_year": 2016, "notes": "High-end Titanium; $200+ required for quality"}
+  ],
+  "motherboards": [
+    {"name": "ASUS ROG Strix B650E-E", "brand": "ASUS", "chipset": "B650E", "socket": "AM5", "vrm_phases": 16, "vrm_heatsink": true, "pcie_version": "5.0", "ram_slots": 4, "max_ram_speed": 6400, "price_usd": 329, "release_year": 2022, "notes": "Quality VRM; good for Ryzen 9"},
+    {"name": "MSI B650M Mortar", "brand": "MSI", "chipset": "B650", "socket": "AM5", "vrm_phases": 12, "vrm_heatsink": true, "pcie_version": "4.0", "ram_slots": 4, "max_ram_speed": 6400, "price_usd": 199, "release_year": 2022, "notes": "Budget B650; adequate for Ryzen 5/7"},
+    {"name": "ASUS ROG Maximus Z790 Hero", "brand": "ASUS", "chipset": "Z790", "socket": "LGA1700", "vrm_phases": 20, "vrm_heatsink": true, "pcie_version": "5.0", "ram_slots": 4, "max_ram_speed": 7800, "price_usd": 629, "release_year": 2022, "notes": "High-end Z790; excellent VRM"},
+    {"name": "Gigabyte B760M DS3H", "brand": "Gigabyte", "chipset": "B760", "socket": "LGA1700", "vrm_phases": 6, "vrm_heatsink": false, "pcie_version": "4.0", "ram_slots": 4, "max_ram_speed": 5600, "price_usd": 99, "release_year": 2023, "notes": "Budget B760; weak VRM; not for overclocking"},
+    {"name": "ASRock X670E Taichi", "brand": "ASRock", "chipset": "X670E", "socket": "AM5", "vrm_phases": 24, "vrm_heatsink": true, "pcie_version": "5.0", "ram_slots": 4, "max_ram_speed": 6600, "price_usd": 499, "release_year": 2022, "notes": "Premium X670E; dual chipset; top VRM"}
+  ],
+  "coolers": [
+    {"name": "Noctua NH-D15", "brand": "Noctua", "type": "Air", "tdp_support": 220, "noise_db": 24.6, "size_mm": 160, "price_usd": 109, "release_year": 2014, "notes": "Best air cooler; dual tower"},
+    {"name": "Arctic Liquid Freezer II 360", "brand": "Arctic", "type": "AIO", "tdp_support": 250, "noise_db": 22.5, "size_mm": 360, "price_usd": 109, "release_year": 2019, "notes": "360mm AIO; excellent value"},
+    {"name": "Cooler Master Hyper 212", "brand": "Cooler Master", "type": "Air", "tdp_support": 150, "noise_db": 27, "size_mm": 120, "price_usd": 34, "release_year": 2011, "notes": "Budget single-tower; not for i9"},
+    {"name": "NZXT Kraken X73", "brand": "NZXT", "type": "AIO", "tdp_support": 250, "noise_db": 21, "size_mm": 360, "price_usd": 179, "release_year": 2020, "notes": "Premium 360mm AIO"}
+  ],
+  "cases": [
+    {"name": "Fractal Design Torrent", "brand": "Fractal", "form_factor": "ATX", "max_gpu_mm": 461, "fan_mounts": 7, "included_fans": 5, "tempered_glass": true, "price_usd": 189, "release_year": 2021, "notes": "Excellent airflow"},
+    {"name": "NZXT H7 Flow", "brand": "NZXT", "form_factor": "ATX", "max_gpu_mm": 400, "fan_mounts": 7, "included_fans": 2, "tempered_glass": true, "price_usd": 129, "release_year": 2022, "notes": "Good airflow; minimal included fans"},
+    {"name": "Lian Li O11 Dynamic", "brand": "Lian Li", "form_factor": "ATX", "max_gpu_mm": 420, "fan_mounts": 9, "included_fans": 0, "tempered_glass": true, "price_usd": 149, "release_year": 2018, "notes": "No included fans"}
+  ],
+  "use_case_recommendations": {
+    "gaming_1080p": {
+      "min_vram": 6, "recommended_vram": 8, "min_bandwidth": 150,
+      "recommended_tier": ["mid_range", "upper_mid", "high_end", "enthusiast"],
+      "description": "1080p gaming - most GPUs handle this well"
+    },
+    "gaming_1440p": {
+      "min_vram": 8, "recommended_vram": 12, "min_bandwidth": 300,
+      "recommended_tier": ["upper_mid", "high_end", "enthusiast"],
+      "description": "1440p gaming - needs mid-range or better"
+    },
+    "gaming_4k": {
+      "min_vram": 12, "recommended_vram": 16, "min_bandwidth": 500,
+      "recommended_tier": ["high_end", "enthusiast"],
+      "description": "4K gaming - needs high-end GPU with sufficient bandwidth"
+    },
+    "ai_ml": {
+      "min_vram": 12, "recommended_vram": 24, "min_bandwidth": 400,
+      "recommended_tier": ["high_end", "enthusiast"],
+      "description": "AI/ML workloads - needs maximum VRAM and AI TOPS"
+    },
+    "3d_modeling": {
+      "min_vram": 8, "recommended_vram": 12, "min_bandwidth": 300,
+      "recommended_tier": ["upper_mid", "high_end", "enthusiast"],
+      "description": "3D modeling - viewport performance benefits from bandwidth"
+    },
+    "video_editing": {
+      "min_vram": 8, "recommended_vram": 16, "min_bandwidth": 250,
+      "recommended_tier": ["upper_mid", "high_end", "enthusiast"],
+      "description": "Video editing - VRAM helps with timeline scrubbing"
+    },
+    "ray_tracing": {
+      "min_vram": 8, "recommended_vram": 12, "min_bandwidth": 400,
+      "recommended_tier": ["upper_mid", "high_end", "enthusiast"],
+      "description": "Ray tracing - needs RT cores and high bandwidth"
+    }
+  },
+  "scam_thresholds": {
+    "gpu_price_per_gb_vram_max": 60,
+    "ssd_price_per_gb_max": 0.12,
+    "psu_price_per_watt_min": 0.08,
+    "cpu_price_per_core_min": 8,
+    "fake_price_ratio": 0.4,
+    "mining_card_price_discount": 0.6
+  }
+}
